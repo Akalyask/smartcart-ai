@@ -1,0 +1,2 @@
+# smartcart-ai
+ecommerse application
